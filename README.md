@@ -117,7 +117,7 @@ The analysis converts raw customer data into meaningful insights that can suppor
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Akshit-Srivastava1/customer_behavior_dashboard
 cd Customer-Shopping-Behavior-Analysis
 ```
 
